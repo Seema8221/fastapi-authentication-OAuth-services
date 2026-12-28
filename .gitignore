@@ -1,0 +1,5 @@
+# Specific files
+.env
+# Common Python artifacts
+__pycache__/
+.venv/
