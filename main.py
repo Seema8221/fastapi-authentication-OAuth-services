@@ -7,7 +7,3 @@ app = FastAPI()
 Base.metadata.create_all(engine)
 
 app.include_router(task_route)
-
-@app.get('/')
-def testApi():
-    return "Success full Setup"
